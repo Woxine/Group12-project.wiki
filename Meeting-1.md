@@ -1,7 +1,10 @@
 # Group Meeting
 **Date**: 26 Jan 2026
+
 **Start Time**: 15:00
+
 **End Time**: 15:50
+
 **Location**: Online
 
 ***
@@ -63,5 +66,7 @@ Uncertainty about how to write a requirement document.
 ## 4. Next Meeting
 
 **Date**: 27 Jan 2026
+
 **Time**: 20:00
+
 **Location**: Online

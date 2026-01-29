@@ -50,14 +50,20 @@
 Unfamiliar with automated testing tools and methods.
 ### Requirement
 Design work is difficult to begin before the requirements engineering is completed.
+### Task Assign
+This seems a bit unreasonable and needs further discussion.
+
 ***
 
 ## 4. Actions Arising
 
 | Date | Action | Who | When | State |
 |:--------|:--------|:--------|:--------|:--------|
-| today | Conduct a requirements analysis | Hongsen Tian, Shijie Ruan, Dao Liang | 30 Jan 2026 | Uncompleted |
-| today | Familiar with Uniapp | Yuejie Duan, Jingkai Gao | 30 Jan 2026 | Uncompleted |
+| 27 Jan 2026 | UI Design | Jingkai Gao | 30 Jan 2026 | Uncompleted |
+| 27 Jan 2026 | Back-end Database Design | Dao Liang | 30 Jan 2026 | Uncompleted |
+| 27 Jan 2026 | Architecture design and interface design | Hongsen Tian, Shijie Ruan | 30 Jan 2026 | Uncompleted |
+| 2 Feb 2026 | Front-end and back-end function development | Hongsen Tian, Shijie Ruan, Dao Liang, Jingkai Gao | 8 Feb 2026 | Uncompleted |
+| 5 Feb 2026 | Testing | Hongsen Tian, Shijie Ruan | 8 Feb 2026 | Uncompleted |
 
 ***
 

@@ -36,6 +36,10 @@
 |:--------|:--------|:--------|:--------|:--------|
 | today | Conduct a requirements analysis | Hongsen Tian, Shijie Ruan, Dao Liang | 30 Jan 2026 | Uncompleted |
 | today | Familiar with Uniapp | Yuejie Duan, Jingkai Gao | 30 Jan 2026 | Uncompleted |
+| today | Write requirement document | Hongsen Tian, Shijie Ruan, Dao Liang, Yuejie Duan, Jingkai Gao | 30 Jan 2026 | Uncompleted |
+
+***
+
 ## 2. Discussion of Progress
 1. Define the overall goals and assign specific tasks for Sprint 1.
     * Write requirement document

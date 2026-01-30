@@ -87,17 +87,21 @@ The system will support the following **priority 1 functionalities**:
 - **Error Handling**: Invalid time range, pricing model errors
 - **Associated Functions**: Payment processing (ID: 6), rental booking (ID: 5)
 
-## 3. User Stories
+## 3. Non-Functional Requirement
 
-1. User
+
+
+## 4. User Stories
+
+4.1 User
 As a registered user, I want to browse electric scooter rental prices and reserve a specific scooter to make payment so that I can obtain usage authorization and view my reservation confirmation information.
 
-2. Admin
+4.2 Admin
 As a system administrator, I want to configure detailed information/pricing for electric scooters and view weekly revenue statistics so that I can maintain operating costs and monitor business performance.
 
-## 4. Data Model Design
+## 5. Data Model Design
 
-### 4.1 Entity-Relationship Diagram
+### 5.1 Entity-Relationship Diagram
 
 ```
 User --< Booking >-- Scooter
@@ -105,7 +109,7 @@ User --< Booking >-- Scooter
       |--<payment>--|
 ```
 
-### 4.2 Core Data Dictionary
+### 5.2 Core Data Dictionary
 
 **User Table**
 

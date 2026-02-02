@@ -73,7 +73,7 @@ This seems a bit unreasonable and needs further discussion.
 
 ## 5. Next Meeting
 
-**Date**: 29 Jan 2026
+**Date**: 30 Jan 2026
 
 **Time**: 20:00
 

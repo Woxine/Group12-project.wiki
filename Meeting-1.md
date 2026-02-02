@@ -58,9 +58,9 @@ Uncertainty about how to write a requirement document.
 
 | Date | Action | Who | When | State |
 |:--------|:--------|:--------|:--------|:--------|
-| today | Conduct a requirements analysis | Hongsen Tian, Shijie Ruan, Dao Liang | 30 Jan 2026 | Uncompleted |
-| today | Familiar with Uniapp | Yuejie Duan, Jingkai Gao | 30 Jan 2026 | Uncompleted |
-| today | Write requirement document | Hongsen Tian, Shijie Ruan, Dao Liang, Yuejie Duan, Jingkai Gao | 30 Jan 2026 | Uncompleted |
+| today | Conduct a requirements analysis | Hongsen Tian, Shijie Ruan, Dao Liang | 30 Jan 2026 | Completed |
+| today | Familiar with Uniapp | Yuejie Duan, Jingkai Gao | 30 Jan 2026 |Completed |
+| today | Write requirement document | Hongsen Tian, Shijie Ruan, Dao Liang, Yuejie Duan, Jingkai Gao | 30 Jan 2026 | Completed |
 
 ***
 

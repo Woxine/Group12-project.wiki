@@ -80,7 +80,6 @@ The task arrangement is not clear enough, and the details of the task are not sp
 |:--------|:--------|:--------|:--------|:--------|
 | 2 Feb 2026 | UI Design | Jingkai Gao | 5 Feb 2026 | Uncompleted |
 | 2 Feb 2026 | Back-end development | Dao Liang | 5 Feb 2026 | Ready |
-| 2 Feb 2026 | Front-end and back-end function development | Hongsen Tian, Shijie Ruan, Dao Liang, Jingkai Gao | 8 Feb 2026 | Ready |
 
 ***
 

@@ -85,7 +85,7 @@ The task arrangement is not clear enough, and the details of the task are not sp
 
 ## 5. Next Meeting
 
-**Date**: 3 Feb 2026
+**Date**: 4 Feb 2026
 
 **Time**: 17:00
 

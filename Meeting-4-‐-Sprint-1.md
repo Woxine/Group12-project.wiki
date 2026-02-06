@@ -63,9 +63,11 @@ The development results of the front-end and back-end will be merged into the de
 
 ## 3. Risk and Issues
 ### Technical
-Unclear architecture design may cause conflicts during the development process, thereby increasing the risk of rework.
+* The integration of the Spring Boot framework (backend) with UniApp (frontend)
+* Spring Boot Environment Configuration and Specifications
+* MySQL Database Configuration
 ### Manage
-The task arrangement is not clear enough, and the details of the task are not specific enough, which may lead to deviations in members' understanding of the task, resulting in risks of overdue, low efficiency, and low quality.
+There is a risk of delay in software testing work due to delays
 
 ***
 

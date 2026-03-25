@@ -1,0 +1,26 @@
+# **Sprint 1 Outcomes**
+
+- **Requirements Analysis**
+- **Completed Database Design**
+- **Interface Documentation Completion**
+- **Backend Development**
+  - User authentication (Login/Registration)
+  - Admin functions:
+    - Add new e-scooters
+    - Modify e-scooter information
+    - View revenue data
+  - User functions
+    - View available e-scooters
+    - Booking system implementation 
+- **Backend Testing**
+- **Frontend Development**
+  - User panel features
+    - Login/Registration pages
+    - Home page
+    - Booking page
+  - Admin panel features
+    - Add e-scooters
+    - View all e-scooter information
+    - Modify e-scooter status
+    - View revenue data
+- **Frontend-Backend Integration**

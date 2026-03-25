@@ -103,53 +103,5 @@ As a system administrator, I want to configure detailed information/pricing for 
 
 ### 5.1 Entity-Relationship Diagram
 
-```
-User --< Booking >-- Scooter
-      |             | 
-      |--<payment>--|
-```
-
-### 5.2 Core Data Dictionary
-
-**User Table**
-
-| Field Name | Data Type | Description |
-| ------ |------ |------ |
-| user_id | PK | Unique user identifier |
-| name | String | User's full name |
-| email | String | User's email address |
-| password_hash | String | Hashed password for security |
-| registration_date | DateTime | Date of account creation |
-
-**Scooter Table**
-
-| Field Name | Data Type | Description |
-| ------ |------ |------ |
-| scooter_id | PK | Unique scooter identifier |
-| current_location | GeoPoint | Current GPS coordinates |
-| status | Enum | Availability status (available, in_use, maintenance) |
-| last_maintenance_date | DateTime | Date of last maintenance |
-
-**Booking Table**
-
-| Field Name | Data Type | Description |
-| ------ |------ |------ |
-| booking_id | PK | Unique booking identifier |
-| user_id | FK | Reference to User table |
-| scooter_id | FK | Reference to Scooter table |
-| start_time | DateTime | Rental start time |
-| end_time | DateTime | Rental end time |
-| total_fee | Decimal | Calculated rental fee |
-| status | Enum | Booking status (confirmed, completed, cancelled) |
-
-**Payment Table**
-
-| Field Name | Data Type | Description |
-| ------ |------ |------ |
-| payment_id | PK | Unique payment identifier |
-| booking_id | FK | Reference to Booking table |
-| amount | Decimal | Payment amount |
-| payment_method | String | Payment method used |
-| transaction_date | DateTime | Date and time of transaction |
-| status | Enum | Payment status (success, failed) |
+![Entity relationship diagram](https://github.com/Woxine/Group12-project/blob/main/images/ER%20Diagram.png)
 

@@ -68,6 +68,6 @@ The specific implementation of functional requirement ID 9 is unclear, and its d
 
 **Date**: 12 Apirl 2026
 
-**Time**: 17:00
+**Time**: 14:00
 
-**Location**: Online
+**Location**: Offline

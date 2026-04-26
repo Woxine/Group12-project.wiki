@@ -58,6 +58,7 @@
 | 16 Apirl 2026 | Add discount function | Jingkai Gao, Dao Liang | 17 Apirl 2026 | Uncompleted |
 | 16 Apirl 2026 | Support multiple clients to use simultaneously | Jingkai Gao, Dao Liang | 17 Apirl 2026 | Uncompleted |
 | 16 Apirl 2026 | Fix issues with the feedback system | Jingkai Gao, Dao Liang | 17 Apirl 2026 | Uncompleted |
+| 18 Apirl 2026 | Testing | Hongsen Tian | 19 Apirl 2026 | Uncompleted |
 
 ***
 
@@ -65,6 +66,6 @@
 
 **Date**: 20 Apirl 2026
 
-**Time**: 14:00
+**Time**: 17:00
 
 **Location**: Offline
